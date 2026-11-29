@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#F5F5F5",
+   "material": "Smooth painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#B0B0B0",
+   "material": "Seamless resin or polished concrete",
+   "category": "concrete",
+   "finish": "satin",
+   "confidence": 0.85
+  },
+  "ceiling": {
+   "hex": "#F5F5F5",
+   "material": "Smooth painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

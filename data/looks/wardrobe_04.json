@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#B0B0A8",
+   "material": "Painted vertical tongue-and-groove wood panelling",
+   "category": "wood_panelling",
+   "finish": "matte",
+   "confidence": 0.96
+  },
+  "floor": {
+   "hex": "#C4A484",
+   "material": "Light oak engineered hardwood planks",
+   "category": "hardwood",
+   "finish": "matte",
+   "confidence": 0.92
+  },
+  "ceiling": {
+   "hex": "#F0F0F0",
+   "material": "Smooth painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.98
+  }
+ }
+}

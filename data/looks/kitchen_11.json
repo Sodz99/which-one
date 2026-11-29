@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#8A9174",
+   "material": "Painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#C9B18C",
+   "material": "Light oak hardwood herringbone",
+   "category": "hardwood",
+   "finish": "satin",
+   "confidence": 0.9
+  },
+  "ceiling": {
+   "hex": "#EFEFEF",
+   "material": "Painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#E0D8CC",
+   "material": "Smooth painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#B8A080",
+   "material": "Light oak planks",
+   "category": "hardwood",
+   "finish": "matte",
+   "confidence": 0.85
+  },
+  "ceiling": {
+   "hex": "#F0F0F0",
+   "material": "Smooth painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

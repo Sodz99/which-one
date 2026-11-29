@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#CCBFAB",
+   "material": "Painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#D2C4A8",
+   "material": "Light oak plank laminate flooring",
+   "category": "laminate",
+   "finish": "satin",
+   "confidence": 0.85
+  },
+  "ceiling": {
+   "hex": "#FFFFFF",
+   "material": "Painted plasterboard with cornice",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

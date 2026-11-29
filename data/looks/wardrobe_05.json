@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#F0F0F0",
+   "material": "Painted drywall with painted black stripes",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#C8A57A",
+   "material": "Light oak plank laminate",
+   "category": "laminate",
+   "finish": "satin",
+   "confidence": 0.85
+  },
+  "ceiling": {
+   "hex": "#F0F0F0",
+   "material": "Painted drywall ceiling",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

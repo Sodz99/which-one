@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#F5F5F5",
+   "material": "Smooth plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#E0D0C0",
+   "material": "Light oak planks",
+   "category": "hardwood",
+   "finish": "satin",
+   "confidence": 0.75
+  },
+  "ceiling": {
+   "hex": "#F0F0F0",
+   "material": "Smooth plasterboard",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

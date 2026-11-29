@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#D8C8A8",
+   "material": "Painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  },
+  "floor": {
+   "hex": "#A68E6A",
+   "material": "Wood-look laminate plank",
+   "category": "laminate",
+   "finish": "satin",
+   "confidence": 0.8
+  },
+  "ceiling": {
+   "hex": "#F0F0F0",
+   "material": "Painted plaster",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.95
+  }
+ }
+}

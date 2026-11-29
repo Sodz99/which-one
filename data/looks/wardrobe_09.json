@@ -1,0 +1,26 @@
+{
+ "model": "gemini-3-pro-image-preview",
+ "surfaces": {
+  "wall": {
+   "hex": "#EEEEEE",
+   "material": "Painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.9
+  },
+  "floor": {
+   "hex": "#D0D0D0",
+   "material": "Polished concrete",
+   "category": "concrete",
+   "finish": "matte",
+   "confidence": 0.8
+  },
+  "ceiling": {
+   "hex": "#EEEEEE",
+   "material": "Painted drywall",
+   "category": "painted_plaster",
+   "finish": "matte",
+   "confidence": 0.9
+  }
+ }
+}

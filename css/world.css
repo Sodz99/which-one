@@ -1,0 +1,52 @@
+/* Paper, ink, stone, hairline. Amber and leaf live only inside the 3D scene. */
+:root {
+  --paper: #f4f1ea;
+  --ink: #1c1c1a;
+  --stone: #8c887f;
+  --hairline: #dad5c9;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;            /* nothing scrolls */
+  background: var(--paper);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+#c {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  touch-action: none;
+  outline: none;
+}
+
+#back {
+  position: fixed;
+  left: 6vw;
+  bottom: 6vh;
+  width: 44px;
+  height: 44px;
+  margin: -10px;
+  padding: 10px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(24px);
+  transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
+}
+#back svg { display: block; fill: none; stroke: var(--stone); stroke-width: 1.5; opacity: 0.6; transition: opacity 0.6s var(--ease); }
+#back.show { opacity: 1; pointer-events: auto; transform: none; }
+#back:hover svg, #back:focus-visible svg { opacity: 1; }
+#back:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  #back { transition: opacity 0.4s linear; transform: none; }
+}
